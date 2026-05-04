@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IronAura - AI-Powered Gym Companion</title>
+    <title>IronAura - Your Personal AI Fitness Companion</title>
     <style>
         * {
             margin: 0;
@@ -56,52 +56,54 @@
             color: #5B8CFF;
         }
 
-        /* Hero Section */
+        /* Hero Section - Minimalist */
         .hero {
             max-width: 1200px;
             margin: 0 auto;
-            padding: 4rem 2rem;
+            padding: 6rem 2rem;
             text-align: center;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            min-height: 70vh;
+            min-height: 80vh;
         }
 
         .hero-icon {
-            width: 120px;
-            height: 120px;
-            margin-bottom: 2rem;
+            width: 140px;
+            height: 140px;
+            margin-bottom: 2.5rem;
             background: linear-gradient(135deg, #7B5CFF 0%, #5B8CFF 100%);
             border-radius: 30px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 3rem;
+            font-size: 4rem;
             box-shadow: 0 20px 60px rgba(123, 92, 255, 0.3);
         }
 
         h1 {
-            font-size: 3.5rem;
-            margin-bottom: 1rem;
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
             background: linear-gradient(135deg, #FFFFFF 0%, #ECEDEE 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
             line-height: 1.2;
+            font-weight: 800;
         }
 
         .tagline {
-            font-size: 1.3rem;
+            font-size: 1.4rem;
             color: #9BA1A6;
-            margin-bottom: 2rem;
-            max-width: 600px;
+            margin-bottom: 3rem;
+            max-width: 700px;
+            line-height: 1.8;
         }
 
         .cta-button {
             display: inline-block;
-            padding: 1rem 2.5rem;
+            padding: 1.2rem 3rem;
             background: linear-gradient(135deg, #7B5CFF 0%, #5B8CFF 100%);
             color: white;
             text-decoration: none;
@@ -119,61 +121,64 @@
             box-shadow: 0 15px 40px rgba(123, 92, 255, 0.4);
         }
 
-        /* Features Section */
-        .features {
+        /* Teaser Benefits Section */
+        .benefits {
             max-width: 1200px;
             margin: 4rem auto;
             padding: 0 2rem;
         }
 
-        .features h2 {
-            font-size: 2.5rem;
+        .benefits h2 {
+            font-size: 2rem;
             text-align: center;
             margin-bottom: 3rem;
+            color: #ECEDEE;
         }
 
-        .features-grid {
+        .benefits-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
         }
 
-        .feature-card {
+        .benefit-card {
             background: rgba(26, 29, 36, 0.8);
             border: 1px solid rgba(91, 140, 255, 0.2);
             border-radius: 20px;
-            padding: 2rem;
+            padding: 2.5rem;
             transition: all 0.3s;
             backdrop-filter: blur(10px);
+            text-align: center;
         }
 
-        .feature-card:hover {
+        .benefit-card:hover {
             border-color: rgba(91, 140, 255, 0.5);
             transform: translateY(-5px);
             box-shadow: 0 10px 30px rgba(91, 140, 255, 0.1);
         }
 
-        .feature-icon {
-            font-size: 2.5rem;
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.4rem;
             margin-bottom: 1rem;
+            font-weight: 600;
         }
 
-        .feature-card h3 {
-            font-size: 1.3rem;
-            margin-bottom: 0.8rem;
-        }
-
-        .feature-card p {
+        .benefit-card p {
             color: #9BA1A6;
-            font-size: 0.95rem;
-            line-height: 1.6;
+            font-size: 1rem;
+            line-height: 1.7;
         }
 
         /* Launch Section */
         .launch-section {
             max-width: 1200px;
-            margin: 4rem auto;
-            padding: 3rem 2rem;
+            margin: 5rem auto;
+            padding: 4rem 2rem;
             background: rgba(123, 92, 255, 0.1);
             border: 1px solid rgba(91, 140, 255, 0.3);
             border-radius: 20px;
@@ -182,14 +187,17 @@
         }
 
         .launch-section h2 {
-            font-size: 2rem;
-            margin-bottom: 1rem;
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
         }
 
         .launch-section p {
             font-size: 1.1rem;
             color: #9BA1A6;
-            margin-bottom: 2rem;
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
         }
 
         .app-stores {
@@ -225,7 +233,7 @@
         /* Footer */
         footer {
             max-width: 1200px;
-            margin: 4rem auto 0;
+            margin: 5rem auto 0;
             padding: 2rem;
             border-top: 1px solid rgba(91, 140, 255, 0.2);
             text-align: center;
@@ -236,11 +244,11 @@
         /* Responsive */
         @media (max-width: 768px) {
             h1 {
-                font-size: 2.2rem;
+                font-size: 2.5rem;
             }
 
             .tagline {
-                font-size: 1rem;
+                font-size: 1.1rem;
             }
 
             nav ul {
@@ -248,18 +256,24 @@
                 font-size: 0.85rem;
             }
 
-            .features-grid {
+            .benefits-grid {
                 grid-template-columns: 1fr;
             }
 
             .hero {
-                padding: 2rem 1rem;
-                min-height: 50vh;
+                padding: 3rem 1rem;
+                min-height: 60vh;
             }
 
             .app-stores {
                 flex-direction: column;
                 align-items: center;
+            }
+
+            .hero-icon {
+                width: 100px;
+                height: 100px;
+                font-size: 3rem;
             }
         }
     </style>
@@ -269,56 +283,39 @@
     <nav>
         <div class="logo">IronAura</div>
         <ul>
-            <li><a href="#features">Features</a></li>
+            <li><a href="#benefits">Benefits</a></li>
             <li><a href="#launch">Launch</a></li>
         </ul>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- Hero Section - Minimalist Teaser -->
     <section class="hero">
-        <div class="hero-icon">💪⚡</div>
-        <h1>Your AI-Powered Gym Companion</h1>
-        <p class="tagline">900+ exercises, smart workout generation, real-time tracking, and AI-driven insights. Train smarter, achieve more.</p>
+        <div class="hero-icon">💪</div>
+        <h1>IronAura</h1>
+        <p class="tagline">Your personal AI fitness companion</p>
+        <button class="cta-button">Coming Soon</button>
     </section>
 
-    <!-- Features Section -->
-    <section class="features" id="features">
-        <h2>Powerful Features</h2>
-        <div class="features-grid">
-            <div class="feature-card">
-                <div class="feature-icon">🏋️</div>
-                <h3>900+ Exercises</h3>
-                <p>Comprehensive exercise library covering barbell, dumbbell, cable, machine, bodyweight, and cardio movements.</p>
+    <!-- Benefits Section - Teaser Approach -->
+    <section class="benefits" id="benefits">
+        <h2>What's Inside</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">⚡</div>
+                <h3>Smart Workouts</h3>
+                <p>Personalized training tailored to your goals and preferences</p>
             </div>
 
-            <div class="feature-card">
-                <div class="feature-icon">⚡</div>
-                <h3>Aura Engine</h3>
-                <p>AI-powered workout generator that creates personalized routines based on your goals, time, and equipment.</p>
+            <div class="benefit-card">
+                <div class="benefit-icon">📊</div>
+                <h3>Track Progress</h3>
+                <p>See what matters most and watch yourself improve</p>
             </div>
 
-            <div class="feature-card">
-                <div class="feature-icon">📊</div>
-                <h3>Smart Tracking</h3>
-                <p>Log sets, reps, weight, and RPE with auto-fill. Track PRs, streaks, and body measurements in real-time.</p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">⏱️</div>
-                <h3>HIIT & Cardio</h3>
-                <p>Built-in interval timer with customizable work/rest periods, cardio tracking, and 8+ HIIT templates.</p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">📈</div>
-                <h3>Analytics</h3>
-                <p>Visualize your progress with volume trends, strength trends, muscle group heatmaps, and weekly summaries.</p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">🎯</div>
-                <h3>Gamification</h3>
-                <p>Earn badges, build streaks, compete on the PR Wall of Fame, and unlock achievements as you progress.</p>
+            <div class="benefit-card">
+                <div class="benefit-icon">🔥</div>
+                <h3>Stay Motivated</h3>
+                <p>Build streaks and maintain momentum on your fitness journey</p>
             </div>
         </div>
     </section>
@@ -326,7 +323,7 @@
     <!-- Launch Section -->
     <section class="launch-section" id="launch">
         <h2>Launching Soon</h2>
-        <p>IronAura is coming to your phone. Get ready to transform your fitness journey.</p>
+        <p>IronAura is coming to transform how you train. Be among the first to experience the future of fitness.</p>
         <div class="app-stores">
             <div class="store-badge">
                 <span class="store-icon">🍎</span>
@@ -341,7 +338,7 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 IronAura. All rights reserved. | AI-Powered Fitness Companion</p>
+        <p>&copy; 2026 IronAura. All rights reserved.</p>
     </footer>
 </body>
 </html>
